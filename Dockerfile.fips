@@ -16,7 +16,7 @@
 #   this file, source as-is     13 CVEs (1 CRITICAL / 12 HIGH)    0 os-pkgs, 13 go
 #   this file + bumped go.mod    0 CVEs                           0 os-pkgs,  0 go
 #
-# Requires go-fips >= 1.25: `go mod tidy` resolved the module to `go 1.25.0`.
+# Requires go-fips >= 1.26: the 2026-12 dependency update resolved the module to `go 1.26.0`.
 FROM cgr.dev/armedia.com/go-fips:1.27 AS builder
 WORKDIR /workspace
 COPY go.mod go.sum ./
